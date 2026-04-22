@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>LEETMETRIC</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  </head>
+  <body
+    class="bg-gray-400 text-white min-h-screen flex items-center justify-center"
+  >
+    <div
+      class="container max-w-md w-full text-center bg-gray-700 p-6 border rounded-xl shadow-2xl shadow-black"
+    >
+      <h1 class="heading gap-5 text-4xl">LEETMETRIC</h1>
+      <div class="user-container mb-6 items-center justify-center gap-5">
+        <p class="mb-3 gap-5">Enter Your User Name</p>
+        <div
+          class="user-container-input flex justify-center items-center gap-5"
+        >
+          <input
+            type="text"
+            placeholder="Enter Your User-ID"
+            id="user-input"
+            class="bg-blue-500 px-2 py-2 focus:outline-none hover:bg-blue-600 rounded-lg"
+          />
+          <button
+            id="search-btn"
+            class="bg-black rounded-lg px-4 py-2 gap hover:bg-blue-700 transition">
+            Search
+          </button>
+        </div>
+      </div>
+      
+
+      <div class=" space-y-2 flex flex-row justify-evenly flex-wrap  gap-[10px] hidden " id="stats-container">
+       
+<div
+  class="easy-progress relative w-[120px] h-[120px] rounded-full flex flex-col items-center justify-center text-[16px]"
+>
+  <div class="absolute inset-0 rounded-full"></div>
+  <div class="absolute w-[85%] h-[85%] bg-gray-700 rounded-full"></div>
+  <span id="easy-label" class="z-10"></span>
+  <span class="z-10">Easy</span>
+</div>
+
+
+<div
+  class="medium-progress relative w-[120px] h-[120px] rounded-full flex flex-col items-center justify-center text-[16px]"
+>
+  <div class="absolute inset-0 rounded-full"></div>
+  <div class="absolute w-[85%] h-[85%] bg-gray-700 rounded-full"></div>
+  <span id="medium-label" class="z-10"></span>
+  <span class="z-10">Medium</span>
+</div>
+
+
+<div
+  class="hard-progress relative w-[120px] h-[120px] rounded-full flex flex-col items-center justify-center text-[16px]"
+>
+  <div class="absolute inset-0 rounded-full"></div>
+  <div class="absolute w-[85%] h-[85%] bg-gray-700 rounded-full"></div>
+  <span id="hard-label" class="z-10"></span>
+  <span class="z-10">Hard</span>
+</div>
+
+        <div class="stats-card"></div>
+      </div>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
